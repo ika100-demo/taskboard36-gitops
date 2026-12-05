@@ -6,4 +6,4 @@ resources:
 - service.yaml
 images:
 - name: ghcr.io/ika100-demo/taskboard36-web
-  newTag: sha-32b374a2485faa15267ef9e62d471878d7a19549
+  newTag: sha-7686b8ad0dfbff1b7da07b2c6ded25b705e27c75
