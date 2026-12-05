@@ -32,7 +32,7 @@ spec:
         - name: PORT
           value: '3000'
         - name: TASK_API_URL
-          value: http://taskboard36-api:8080
+          value: http://taskboard36-api
         resources:
           requests:
             cpu: 100m
